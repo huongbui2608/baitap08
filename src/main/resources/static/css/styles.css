@@ -1,0 +1,23 @@
+.thumb-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.thumb-placeholder {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    background-color: #e9ecef;
+    color: #6c757d;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.table td {
+    vertical-align: middle;
+}
